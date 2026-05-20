@@ -1,0 +1,6 @@
+*.key
+*.csr
+*.pem
+
+*.new
+*.old
